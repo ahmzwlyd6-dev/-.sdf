@@ -1,0 +1,388 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabinet Vétérinaire Mascara - Soins professionnels pour vos animaux</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper@9.0.0/swiper-bundle.min.css">
+</head>
+<body>
+    <!-- Navigation 3D -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-3d">
+                    <img src="logo1.2-removebg-preview.png" alt="Logo Cabinet Vétérinaire">
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">Cabinet Vétérinaire</span>
+                    <span class="logo-subtitle">Mascara</span>
+                </div>
+            </a>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="#accueil" class="nav-link active">
+                    <i class='bx bx-home'></i>
+                    <span data-i18n="home">Accueil</span>
+                </a>
+                <a href="#services" class="nav-link">
+                    <i class='bx bx-plus-medical'></i>
+                    <span data-i18n="services">Services</span>
+                </a>
+                <a href="#equipe" class="nav-link">
+                    <i class='bx bx-user'></i>
+                    <span data-i18n="team">Équipe</span>
+                </a>
+                <a href="#galerie" class="nav-link">
+                    <i class='bx bx-photo-album'></i>
+                    <span data-i18n="gallery">Galerie</span>
+                </a>
+                <a href="#contact" class="nav-link">
+                    <i class='bx bx-phone'></i>
+                    <span data-i18n="contact">Contact</span>
+                </a>
+                
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="fr">
+                        <i class='bx bx-flag'></i>
+                        <span>FR</span>
+                    </button>
+                    <button class="lang-btn" data-lang="en">
+                        <i class='bx bx-flag'></i>
+                        <span>EN</span>
+                    </button>
+                    <button class="lang-btn" data-lang="ar">
+                        <i class='bx bx-flag'></i>
+                        <span>AR</span>
+                    </button>
+                </div>
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <i class='bx bx-menu'></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section avec effet 3D -->
+    <section class="hero" id="accueil">
+        <div class="hero-bg-3d"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title" data-i18n="heroTitle">Soins d'excellence pour vos compagnons</h1>
+                    <p class="hero-subtitle" data-i18n="heroSubtitle">Votre partenaire de confiance pour la santé et le bien-être de vos animaux de compagnie à Mascara et ses environs.</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn-primary btn-3d" data-i18n="appointmentBtn">
+                            <i class='bx bx-calendar'></i>
+                            Prendre rendez-vous
+                        </a>
+                        <a href="#services" class="btn-secondary btn-3d" data-i18n="servicesBtn">
+                            <i class='bx bx-info-circle'></i>
+                            Nos services
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-3d-container">
+                        <img src="Veterinary_amin/DrAmine.jpg" alt="Dr. Amine, vétérinaire" class="hero-img-3d">
+                        <div class="floating-animation">
+                            <div class="float-element float-1">
+                                <i class='bx bx-heart'></i>
+                            </div>
+                            <div class="float-element float-2">
+                                <i class='bx bx-plus-medical'></i>
+                            </div>
+                            <div class="float-element float-3">
+                                <i class='bx bx-shield'></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section avec cartes 3D -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="servicesTitle">Nos Services Vétérinaires</h2>
+                <p class="section-subtitle" data-i18n="servicesSubtitle">Des soins complets pour tous vos animaux de compagnie</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card card-3d">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="service-icon">
+                                <i class='bx bx-plus-medical'></i>
+                            </div>
+                            <h3 data-i18n="consultation">Consultations</h3>
+                            <p data-i18n="consultationDesc">Examen général, diagnostic et traitement pour maintenir la santé de votre animal.</p>
+                        </div>
+                        <div class="card-back">
+                            <h4>Consultations détaillées</h4>
+                            <p>Bilan de santé complet pour tous les animaux</p>
+                            <div class="service-features">
+                                <span><i class='bx bx-check'></i> Examen complet</span>
+                                <span><i class='bx bx-check'></i> Diagnostic précis</span>
+                                <span><i class='bx bx-check'></i> Suivi personnalisé</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="service-card card-3d">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="service-icon">
+                                <i class='bx bx-shield'></i>
+                            </div>
+                            <h3 data-i18n="vaccination">Vaccinations</h3>
+                            <p data-i18n="vaccinationDesc">Programmes de vaccination adaptés à chaque animal selon son âge et son mode de vie.</p>
+                        </div>
+                        <div class="card-back">
+                            <h4>Protection vaccinale</h4>
+                            <p>Calendrier de vaccination personnalisé</p>
+                            <div class="service-features">
+                                <span><i class='bx bx-check'></i> Vaccins essentiels</span>
+                                <span><i class='bx bx-check'></i> Rappels automatisés</span>
+                                <span><i class='bx bx-check'></i> Carnet de santé</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="service-card card-3d">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="service-icon">
+                                <i class='bx bx-cut'></i>
+                            </div>
+                            <h3 data-i18n="surgery">Chirurgie</h3>
+                            <p data-i18n="surgeryDesc">Interventions chirurgicales avec équipement moderne et protocoles de sécurité.</p>
+                        </div>
+                        <div class="card-back">
+                            <h4>Chirurgie avancée</h4>
+                            <p>Bloc opératoire équipé</p>
+                            <div class="service-features">
+                                <span><i class='bx bx-check'></i> Anesthésie sûre</span>
+                                <span><i class='bx bx-check'></i> Monitoring continu</span>
+                                <span><i class='bx bx-check'></i> Suivi post-op</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Équipe Section -->
+    <section class="team" id="equipe">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="teamTitle">Notre Équipe</h2>
+                <p class="section-subtitle" data-i18n="teamSubtitle">Des professionnels passionnés par la santé animale</p>
+            </div>
+            
+            <div class="team-slider swiper">
+                <div class="swiper-wrapper">
+                    <div class="team-member swiper-slide">
+                        <div class="member-card">
+                            <div class="member-image">
+                                <img src="Veterinary_amin/DrAmine.jpg" alt="Dr. Amine">
+                                <div class="member-overlay">
+                                    <div class="social-links">
+                                        <a href="https://www.facebook.com/people/Cabinet-V%C3%A9t%C3%A9rinaire-Mascara/100092851803876/" class="social-link" target="_blank">
+                                            <i class='bx bxl-facebook'></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="member-info">
+                                <h3 data-i18n="drAmine">Dr. Amine</h3>
+                                <p class="member-title" data-i18n="drAmineTitle">Vétérinaire Principal</p>
+                                <p class="member-desc" data-i18n="drAmineDesc">Diplômé de l'École Nationale Vétérinaire avec plus de 10 ans d'expérience en médecine et chirurgie animales.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galerie Section -->
+    <section class="gallery" id="galerie">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="galleryTitle">Notre Galerie</h2>
+                <p class="section-subtitle" data-i18n="gallerySubtitle">Quelques moments de notre travail quotidien</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" style="background-image: url('Veterinary_amin/amine&cat.jpg')">
+                    <div class="gallery-overlay">
+                        <h3 data-i18n="catConsultation">Consultation féline</h3>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background-image: url('Veterinary_amin/dog1.jpg')">
+                    <div class="gallery-overlay">
+                        <h3 data-i18n="dogCare">Soins canins</h3>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background-image: url('Veterinary_amin/Haircut.jpg')">
+                    <div class="gallery-overlay">
+                        <h3 data-i18n="grooming">Toilettage</h3>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background-image: url('Veterinary_amin/splint.jpg')">
+                    <div class="gallery-overlay">
+                        <h3 data-i18n="orthopedic">Soins orthopédiques</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section avec WhatsApp -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="contactTitle">Contactez-nous</h2>
+                <p class="section-subtitle" data-i18n="contactSubtitle">Prenez rendez-vous ou posez vos questions</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class='bx bx-map'></i>
+                        </div>
+                        <div class="info-content">
+                            <h3 data-i18n="address">Adresse</h3>
+                            <p data-i18n="addressValue">Rue des Oliviers, Mascara 29000, Algérie</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class='bx bx-phone'></i>
+                        </div>
+                        <div class="info-content">
+                            <h3 data-i18n="phone">Téléphone</h3>
+                            <p>+213 45 12 34 56</p>
+                            <p data-i18n="emergencyPhone">Urgences: +213 77 12 34 56</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class='bx bx-time'></i>
+                        </div>
+                        <div class="info-content">
+                            <h3 data-i18n="hours">Horaires</h3>
+                            <p data-i18n="weekHours">Lun - Ven: 8h30 - 18h00</p>
+                            <p data-i18n="saturdayHours">Samedi: 9h00 - 13h00</p>
+                            <p data-i18n="sundayHours">Dimanche: Urgences seulement</p>
+                        </div>
+                    </div>
+                    
+                    <div class="whatsapp-contact">
+                        <a href="https://wa.me/213771298140?text=Bonjour%20je%20souhaite%20prendre%20rendez-vous" class="whatsapp-btn" target="_blank">
+                            <i class='bx bxl-whatsapp'></i>
+                            <span>Contactez-nous sur WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="whatsappForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Votre nom" data-i18n-placeholder="formName" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Votre téléphone" data-i18n-placeholder="formPhone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Votre email" data-i18n-placeholder="formEmail">
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="animalType" required>
+                                <option value="" data-i18n="formAnimalDefault">Type d'animal</option>
+                                <option value="Chien" data-i18n="formAnimalDog">Chien</option>
+                                <option value="Chat" data-i18n="formAnimalCat">Chat</option>
+                                <option value="Oiseau" data-i18n="formAnimalBird">Oiseau</option>
+                                <option value="Rongeur" data-i18n="formAnimalRodent">Rongeur</option>
+                                <option value="Autre" data-i18n="formAnimalOther">Autre</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Votre message" rows="5" data-i18n-placeholder="formMessage" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary">
+                            <i class='bx bxl-whatsapp'></i>
+                            <span data-i18n="formSubmit">Envoyer via WhatsApp</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="logo1.2-removebg-preview.png" alt="Logo Cabinet Vétérinaire">
+                    <h3>Cabinet Vétérinaire Mascara</h3>
+                    <p data-i18n="footerSlogan">Des soins professionnels pour vos animaux depuis 2010.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 data-i18n="quickLinks">Liens rapides</h4>
+                    <a href="#accueil" data-i18n="home">Accueil</a>
+                    <a href="#services" data-i18n="services">Services</a>
+                    <a href="#equipe" data-i18n="team">Équipe</a>
+                    <a href="#galerie" data-i18n="gallery">Galerie</a>
+                    <a href="#contact" data-i18n="contact">Contact</a>
+                </div>
+                
+                <div class="footer-social">
+                    <h4 data-i18n="followUs">Suivez-nous</h4>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/people/Cabinet-V%C3%A9t%C3%A9rinaire-Mascara/100092851803876/" class="social-icon" target="_blank">
+                            <i class='bx bxl-facebook'></i>
+                        </a>
+                        <a href="https://wa.me/213771298140" class="social-icon" target="_blank">
+                            <i class='bx bxl-whatsapp'></i>
+                        </a>
+                    </div>
+                    <p class="copyright">© <span id="currentYear">2026</span> Cabinet Vétérinaire Mascara. <span data-i18n="copyright">Tous droits réservés.</span></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/213771298140" class="whatsapp-float" target="_blank">
+        <i class='bx bxl-whatsapp'></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/swiper@9.0.0/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/translate.js"></script>
+</body>
+</html>
